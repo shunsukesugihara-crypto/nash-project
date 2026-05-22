@@ -1,6 +1,6 @@
-# Nash Copilot — Agentic Logistics Exception Resolver
+# Agentic Logistics Exception Resolver
 
-A high-fidelity prototype of an **Autonomic Logistics OS** built for Nash (YC S21). It simulates delivery exceptions, uses an AI agent (GPT-4o) to reason through a recovery plan, and surfaces that plan to a human operator in a transparent, trust-building UI for final approval.
+A high-fidelity prototype of an **Autonomic Logistics OS**. It simulates delivery exceptions, uses an AI agent (GPT-4o) to reason through a recovery plan, and surfaces that plan to a human operator in a transparent, trust-building UI for final approval.
 
 ![Dashboard preview — dark enterprise layout with driver map, AI feed, and trust interface]
 
